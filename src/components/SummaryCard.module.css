@@ -1,0 +1,4 @@
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.card { border-radius: var(--radius); padding: 1.5rem; }
+.label { font-size: 0.8rem; opacity: 0.7; margin-bottom: 0.5rem; color: #000; font-weight: 600; }
+.value { font-family: 'Syne', sans-serif; font-size: 1.8rem; font-weight: 800; color: #000; }

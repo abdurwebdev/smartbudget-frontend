@@ -1,0 +1,10 @@
+.list { display: flex; flex-direction: column; gap: 0.6rem; max-height: 420px; overflow-y: auto; padding-right: 4px; }
+.item { display: flex; align-items: center; gap: 1rem; background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 0.9rem 1rem; transition: background 0.2s; }
+.item:hover { background: rgba(255,255,255,0.08); }
+.emoji { font-size: 1.5rem; }
+.info { flex: 1; }
+.name { font-weight: 500; }
+.meta { font-size: 0.8rem; color: var(--text-muted); }
+.amount { font-family: 'Syne', sans-serif; font-weight: 700; background: var(--grad-2); -webkit-background-clip: text; -webkit-text-fill-color: transparent; white-space: nowrap; }
+.del { background: none; border: none; color: var(--text-muted); cursor: pointer; font-size: 1rem; transition: color 0.2s; padding: 0.2rem 0.4rem; }
+.del:hover { color: #f7374f; }
